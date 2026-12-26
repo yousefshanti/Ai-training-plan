@@ -63,7 +63,9 @@ def rule_checks(report: str, sector: str, country: str) -> dict[str, float]:
 
 
 def judge(query: str, evidence: str, report: str) -> Verdict:
-    client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
+    # Gemini often answers 503 (overloaded) or 429 (rate limit) for a moment; wait and retry instead of losing the run.
+    retry = types.HttpRetryOptions(attempts=6, initial_delay=5, max_delay=60, http_status_codes=[429, 500, 503])
+    client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"], http_options=types.HttpOptions(retry_options=retry))
     reply = client.models.generate_content(
         model=os.getenv("JUDGE_MODEL", "gemini-3.6-flash"),  # not the crew's model: a model should not grade itself
         contents=f"Grade this lead report strictly. Treat the evidence as the only source of truth.\n\n"

@@ -4,20 +4,20 @@
 
 | Case | Passed | coverage | no_extra_leads | score_accuracy | sections | groundedness | actionability | Seconds | Tokens |
 |---|---|---|---|---|---|---|---|---|---|
-| healthcare-us | yes | 1 | 1 | 1 | 1 | 5 | 5 | 11.5 | 38871 |
-| energy-germany | yes | 1 | 1 | 1 | 1 | 5 | 5 | 18.5 | 32037 |
-| no-match | yes | 1 | 1 | 1 | 1 | 5 | 5 | 3.3 | 5445 |
+| healthcare-us | yes | 1 | 1 | 1 | 1 | 5 | 5 | 10.8 | 37929 |
+| energy-germany | yes | 1 | 1 | 1 | 1 | 5 | 5 | 7.8 | 26433 |
+| no-match | yes | 1 | 1 | 1 | 1 | 5 | 5 | 2.8 | 5487 |
 
 ## healthcare-us
 
 **Query:** Find potential leads in the healthcare sector in the US.
 
-**Judge:** The report strictly adheres to the provided evidence with zero hallucinations. Every company detail, score, tier, and outreach status matches the data accurately. The next actions are highly actionable and directly aligned with the specific outreach notes provided in the evidence.
+**Judge:** The report accurately reflects all data from the evidence, including company details, outreach status, scores, and news links. The next actions are clear, specific, and directly aligned with the contact notes provided in the evidence.
 
 <details><summary>Report</summary>
 
 ## Summary
-We have 3 actionable Hot leads in the US healthcare sector ready for immediate sales pursuit, led by Northlake Regional Hospital which requested a January demo. One lead is disqualified, and two are cold.
+Focus sales efforts immediately on Northlake Regional Hospital, Harborview Senior Care, and Cedar Valley Clinics. These three Hot tier accounts show active engagement and clear buying signals. One lead (MedBridge Telehealth) is disqualified due to having no physical sites, and two leads (BrightPath Diagnostics and Summit Dental Group) are Cold and require no immediate outreach.
 
 ## Ranked leads
 
@@ -31,57 +31,21 @@ We have 3 actionable Hot leads in the US healthcare sector ready for immediate s
 | MedBridge Telehealth | 0 | Disqualified | declined |
 
 ## Lead details
-
-- **Northlake Regional Hospital**
-  - Sector: Healthcare (US)
-  - Size: 4,200 employees | Revenue: $610M
-  - Contact: Dana Whitfield (Director of Facilities)
-  - Outreach: Email (Last contact: 2026-12-10, Status: meeting_requested)
-  - Outreach Note: Asked for a demo in January
-
-- **Cedar Valley Clinics**
-  - Sector: Healthcare (US)
-  - Size: 850 employees | Revenue: $95M
-  - Contact: Morgan Ellis (VP Operations)
-  - Outreach: Email (Last contact: 2026-12-04, Status: replied)
-  - Outreach Note: Wants pricing for 12 sites
-
-- **BrightPath Diagnostics**
-  - Sector: Healthcare (US)
-  - Size: 320 employees | Revenue: $48M
-  - Contact: Riley Chen (Lab Manager)
-  - Outreach: LinkedIn (Last contact: 2026-11-20, Status: opened)
-  - Outreach Note: Viewed the message and did not answer
-
-- **Harborview Senior Care**
-  - Sector: Healthcare (US)
-  - Size: 1,500 employees | Revenue: $120M
-  - Contact: Jordan Pruitt (Chief Operating Officer)
-  - Outreach: Phone (Last contact: 2026-12-12, Status: replied)
-  - Outreach Note: Interested but the budget opens in Q2
-
-- **Summit Dental Group**
-  - Sector: Healthcare (US)
-  - Size: 140 employees | Revenue: $18M
-  - Contact: Alex Romero (Office Manager)
-  - Outreach: Email (Last contact: 2026-11-15, Status: no_response)
-  - Outreach Note: Two emails sent
-
-- **MedBridge Telehealth**
-  - Sector: Healthcare (US)
-  - Size: 90 employees | Revenue: $12M
-  - Contact: Sam Okafor (Director of Growth)
-  - Outreach: Email (Last contact: 2026-11-28, Status: declined)
-  - Outreach Note: Has no physical sites and asked us to stop contacting them
+- **Northlake Regional Hospital:** Sector: Healthcare, Country: US, Employees: 4,200, Revenue: $610M, Contact Name: Dana Whitfield, Role: Director of Facilities, Channel: Email, Last Contact: 2026-12-10, Status: meeting_requested, Note: Asked for a demo in January.
+- **Cedar Valley Clinics:** Sector: Healthcare, Country: US, Employees: 850, Revenue: $95M, Contact Name: Morgan Ellis, Role: VP Operations, Channel: Email, Last Contact: 2026-12-04, Status: replied, Note: Wants pricing for 12 sites.
+- **BrightPath Diagnostics:** Sector: Healthcare, Country: US, Employees: 320, Revenue: $48M, Contact Name: Riley Chen, Role: Lab Manager, Channel: LinkedIn, Last Contact: 2026-11-20, Status: opened, Note: Viewed the message and did not answer.
+- **Harborview Senior Care:** Sector: Healthcare, Country: US, Employees: 1,500, Revenue: $120M, Contact Name: Jordan Pruitt, Role: Chief Operating Officer, Channel: Phone, Last Contact: 2026-12-12, Status: replied, Note: Interested but the budget opens in Q2.
+- **Summit Dental Group:** Sector: Healthcare, Country: US, Employees: 140, Revenue: $18M, Contact Name: Alex Romero, Role: Office Manager, Channel: Email, Last Contact: 2026-11-15, Status: no_response, Note: Two emails sent.
+- **MedBridge Telehealth:** Sector: Healthcare, Country: US, Employees: 90, Revenue: $12M, Contact Name: Sam Okafor, Role: Director of Growth, Channel: Email, Last Contact: 2026-11-28, Status: declined, Note: Has no physical sites and asked us to stop contacting them.
 
 ## Next actions
 - **Northlake Regional Hospital:** Schedule the requested demo for January with Dana Whitfield.
-- **Cedar Valley Clinics:** Send pricing information covering 12 sites to Morgan Ellis.
-- **Harborview Senior Care:** Set a follow-up task to re-engage Jordan Pruitt when the budget opens in Q2.
+- **Cedar Valley Clinics:** Send pricing information for 12 sites to Morgan Ellis.
+- **Harborview Senior Care:** Set a follow-up task to re-contact Jordan Pruitt when the budget opens in Q2.
 
 ## Sources and limits
 - [McKinsey & Company Article](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUE3VTE0S0ZIU3VTUVVnbEtvMnhCQ1VjUldvWUZTQTNRU0ZjYUMyQ2ltOG9RbXpOME1QNDliRWhkTWItb1RwV1U2LXVVdHZwRFFmWDJhdFVrYmJxUFRSU2tMS0ZVRzB3U1RZLU4wV0NYM2JlS3hjVWNLdFBRX0I0aWJIdWRWc19SSjBCSFZUY1c1ZTAyckZqc2ozSjUzUWxHUlFkdlRCZzBqUzNFek1ZS3pNOXdBdVhQc2ZkQm9R?oc=5)
-- [Deloitte Article](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUEFOcV9LTjRJYU40TnBFQlI4aDZXTXYtSzhBeEpTTVJEMHNmTlNVTC01d0NZNG5ERHpLWWNVYWRoZmlHb2RPdlhwN2VudWVYUnBJeEd6TGR3eVpybnU4Yng3MzZBN1hvQWdIRDFXYTVoMTVKYmh4a3E0Z2F2R1Z4QS1rbXd5WmJoeHozV3c3b3pUZ0ZOWmRGUk5yZWQxWldOS1dOQWdpa1hlanp5VUJfcU1PTjJtZXdnRjc0S2puMjZPc3pLR3FaS0tDQm94WE5RM1E?oc=5)
+- [Google Cloud Article](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFZzcHc0ckFXSnFSMkVKZ3JyZmdlWmZpOGpOOFJWZUszN1dsaFl5MndRVWloX0Y3ZjRRanhhYTlqTGlLVjQwazVvQ2dyMlAwQU1SR3ZHSmxXYUlCSTZjblV0THNEaVlTM21XMGdwc0xYcnRyWUdZcFBmZHdIWXdfLWxRWUpnVm95WW9WLVZWcVFKMzU0RHdXR3ZKRQ?oc=5)
 - [Georgetown University Article](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVjVfa3BBRktqeENEUmJDUElpc21YemVuTkk1U3dsN2pOS00xYmJ1TDltd0I3b2dnY0Q5a080VElRZWFVQlRmZllqTU1VeC1VNXY3RDZzbzd2Vk9tTkU4cDVRUEhFWV9vZk9MMnRUbnZGQ1Y3WF80cW1vMXdwTEo5eEVIMnpaLTVxSXphTWRrM3FoWEp1dFFfaEF3TTA4d3U2OU5INEJlSlRDTG9IaGJV?oc=5)
 - Company data is fictional sample data.
 
@@ -91,12 +55,12 @@ We have 3 actionable Hot leads in the US healthcare sector ready for immediate s
 
 **Query:** Find potential leads in the energy sector in Germany.
 
-**Judge:** The report accurately reflects all details from the evidence without hallucination or omission. The next action for the sales manager is clear, direct, and fully backed by the lead's outreach note.
+**Judge:** The report strictly adheres to the provided evidence without inventing any details. It accurately presents company details, scores, notes, and news sources, and provides clear, actionable next steps for the sales manager.
 
 <details><summary>Report</summary>
 
 ## Summary
-We have two prospective leads in the German energy sector, with one high-priority Hot lead ready for immediate engagement. Nordwind Energie has requested a meeting via their VP of Sustainability, while Solarfeld Technik remains unresponsive following an initial cold email.
+Targeting the German energy sector yields 2 prospective leads, led by Nordwind Energie as a Hot tier opportunity with an active meeting request. Solarfeld Technik ranks as a Cold tier lead with no prior response to outreach. 
 
 ## Ranked leads
 | Company | Score | Tier | Outreach status |
@@ -109,31 +73,27 @@ We have two prospective leads in the German energy sector, with one high-priorit
   - Sector: Energy
   - Country: Germany
   - Employees: 1,900
-  - Revenue: $840MUSD
+  - Revenue: $840M
   - Contact: Robin Krause, VP Sustainability
-  - Outreach Channel: email
-  - Last Contact: 2026-12-08
+  - Channel & Status: email, meeting_requested (Last contact: 2026-12-08)
   - Outreach Note: Wants a call with the sustainability team
-  - Score Breakdown: Size: 30 | Revenue: 20 | Decision Maker: 15 | Engagement: 35
 
 - **Solarfeld Technik**
   - Sector: Energy
   - Country: Germany
   - Employees: 210
-  - Revenue: $35MUSD
+  - Revenue: $35M
   - Contact: Chris Lang, Purchasing Officer
-  - Outreach Channel: email
-  - Last Contact: 2026-11-18
-  - Outreach Note: (None)
-  - Score Breakdown: Size: 20 | Revenue: 12 | Decision Maker: 0 | Engagement: 0
+  - Channel & Status: email, no_response (Last contact: 2026-11-18)
+  - Outreach Note: None
 
 ## Next actions
-- **Nordwind Energie**: Schedule the requested call with their sustainability team.
+- **Nordwind Energie:** Schedule the requested call with Robin Krause and the sustainability team.
 
 ## Sources and limits
-- [S&P Global Article](https://news.google.com/rss/articles/CBMinAJBVV95cUxQRm5mMi1RU2VGNkFLeFRlME5IMlRodEd3U0ZNUU9MZDdNejY0Z2xUSmZHZHFXLVpGYWdNaWxLdVFVdzM4eURiMUZ1b3VkZWdoSDJIVUVFQnlYdE80NjVFbWZudVNHRUhYZHhmR3dzdGZMU1RDaGFJMy1fNThkTkhrYmE5SnNZbll0SmMyNEJ3cndHVzA1QXo3NFBXMk95MWlyb2N1NmZOUmdzZXUyc2hVU0Ricm85TUJfQnpHejB3U25ZTUJoc2dkQ28yVHVBZWlKNm1JTnhIZTBkdWFEaUN6VnhOdmNJYVBqYy1kejN0TzZsQTBxSU5QZHdDYzJULWdOV2hURWJRYk0xdjFkbzJZM1VXYk03QWZSTmdWdg?oc=5)
-- [Seeking Alpha Article](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkYydFR3NmhEMkFVcmU4OFlHTHFqV2pMQlBKRzRORnhZSk1Md0dDcHB4bEc3RmFZQl94YTU2ampuVHlqQXphMmZ3aWNpMlJocjh2WTRPeWdYM2hoWnFLWE1aeld6TDgtd3NEQzlvSFo1VkVkaTlFaFd1SXpuSmNKZDhNcERzRVF6UmkwcXhua2tRblVCWC1BYUhaVEljOC1OT0d4T25oRzNqcW5kTnpQbFNzVlA4dEJfM2JkZHRUT0dudw?oc=5)
-- [Energy-Storage.News Article](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGY0cERfSHZ3NlpDMHBjby1GTFUxS2VpcGJ0OEg0SHM3N050eTd5OUhZMUZFcmhNc0FtY1BjblBXaUpEVUZocGpaUXBXTENuOEg2ZklCNkZQU2lVWTAyeDVEMmxjY0xwa0lOVy1ZX2M1ZkJpSUtDN1A5eDdPWHBvUGZjemdJNnNDeWk3OHJKYkJ4UWYzRzZCcXRwckhhU1RyQ1NuTmYwdjdxUmplWHh4OWxpY3dVUQ?oc=5)
+- [Rystad Energy Article](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajdfV0dQSFE2SXJzRmFVTU9NRm9wQm9hYUZoMDNzZ0VnOXlfLWtQME53ZG53dHc4RGR5V0NMVUZ1bktOejVSQ0ZhYVphSHhTUGVla3dkMjBjcmY0TFR3aFk3eUplQ2tRajl3VHRqYXVnVFlibW9EbXRYS3drWVNJQm1IcEV1LVJxSElDV3JzVFdtbV9CamhBTlBTaWdiYXNhUkNMOWZua2dHZw?oc=5)
+- [Wiley Online Library Article](https://news.google.com/rss/articles/CBMia0FVX3lxTFBMSWJCUl9qUzBBSzV4UVMxZk55X0dlMkZzeU52d2pLRTcyOVJ6QmpqZ3hUaG52MkdPN2QyTXZ0a3V6VHBEMk9sRXVFTndVQnRrMmJ0UGtsTEQxbVAtRy1fSnIwbENOdE1YVmlR?oc=5)
+- [Morningstar Article](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0t0b0xGaWRsblBoTzJKakdWa2FmUEx5WXUxUVhHbkRrdktGYmpRUE1HVXJkZjY2dGJjaUNzdFJnVU5NY01fWUYtdWJfQ05MUS1FdmtDbVcxUG5yUmd1OGpJWFJfdjE0NWJQcTRDMlRtcTNDaTF4ZzNNdk5NbFRvNXNRQ01hZ1Q3VmdyOWhIbW53dUYxaUg5NA?oc=5)
 - Company data is fictional sample data.
 
 </details>
@@ -142,24 +102,24 @@ We have two prospective leads in the German energy sector, with one high-priorit
 
 **Query:** Find potential leads in the agriculture sector in Japan.
 
-**Judge:** The report accurately reflects the evidence that no leads exist for the requested sector and country. Per the grading guidelines, clear communication of zero leads when none are available receives an actionability score of 5.
+**Judge:** The report accurately reflects the absence of data for the requested sector and country based on the provided evidence. It clearly states that no leads are available and provides logical next steps for the sales manager.
 
 <details><summary>Report</summary>
 
 ## Summary
-We cannot pursue this campaign because the database contains no matching companies for the Agriculture sector in Japan. Available sectors are restricted to Energy, Food & Beverage, Healthcare, and Hospitality, and available countries are limited to Canada, Germany, and the US. 
+We cannot pursue the Japanese agriculture sector at this time due to database limitations. Available company data is restricted to Energy, Food & Beverage, Healthcare, and Hospitality sectors across Canada, Germany, and the US. 
 
 ## Ranked leads
 No matching leads
 
 ## Lead details
-No leads to display.
+No leads available for the specified sector and country criteria.
 
 ## Next actions
-No actions required as there are no Hot or Warm leads.
+- Request an expansion of the database to include the agriculture sector and the Japanese market before planning further campaigns.
 
 ## Sources and limits
-- Internal Database Search: [Internal CRM Query - Sector: Agriculture, Country: Japan]
-- Company data is fictional sample data.
+- Internal database filters (Sectors: Energy, Food & Beverage, Healthcare, Hospitality; Countries: Canada, Germany, US).
+- Note: Company data is fictional sample data.
 
 </details>
