@@ -4,11 +4,11 @@ My work through the [Flowless AI Training Roadmap](roadmap/): Python foundations
 
 ## Progress
 
-**10 of 14 modules complete (71%)**
+**12 of 14 modules complete (86%)**
 
-`██████████████░░░░░░` 71%
+`█████████████████░░░` 86%
 
-**Currently working on:** Phase 3 – Module 6: Model Context Protocol (MCP)
+**Currently working on:** Phase 3 – Module 8: AI Evaluation & Benchmarking (built and tested; needs Langfuse keys for live traces)
 
 | Phase | Module | Status | Folder | Issue |
 |---|---|:---:|---|---|
@@ -22,9 +22,9 @@ My work through the [Flowless AI Training Roadmap](roadmap/): Python foundations
 | 3 – Generative AI | Module 3: Retrieval-Augmented Generation (RAG) — PDF → chunks → MiniLM embeddings → FAISS → Groq LLM. Tuning result: all 18 settings tied at hit rate 1.0 on the 1-page PDF; default pick all-MiniLM-L6-v2, 100-word chunks, k=2. [Run output](phase-3/module-3-rag/rag_pipeline_output.md) | ✅ | [module-3-rag](phase-3/module-3-rag/) | [#10](https://github.com/yousefshanti/Ai-training-plan/issues/10) |
 | 3 – Generative AI | Module 4: Prompt Engineering & Context Engineering — code-review agent prompts with prompt variations. [Results](phase-3/module-4-prompt-engineering/results.md) | ✅ | [module-4-prompt-engineering](phase-3/module-4-prompt-engineering/) | [#11](https://github.com/yousefshanti/Ai-training-plan/issues/11) |
 | 3 – Generative AI | Module 5: LangChain & Building Agents — water-utility monitoring agent (LangChain v1 `create_agent`, 4 tools: meter data, per-meter IQR anomaly detection, demand/leak/efficiency metrics, Open-Meteo weather). Gemini with automatic Groq fallback; 30 pytest tests. [Demo](phase-3/module-5/water-agent/demo.ipynb) | ✅ | [water-agent](phase-3/module-5/water-agent/) | [#12](https://github.com/yousefshanti/Ai-training-plan/issues/12) |
-| 3 – Generative AI | Module 6: Model Context Protocol (MCP) | 🚧 | — | [#13](https://github.com/yousefshanti/Ai-training-plan/issues/13) |
-| 3 – Generative AI | Module 7: Multi-Agent Systems | ⬜ | — | [#14](https://github.com/yousefshanti/Ai-training-plan/issues/14) |
-| 3 – Generative AI | Module 8: AI Evaluation & Benchmarking | ⬜ | — | [#15](https://github.com/yousefshanti/Ai-training-plan/issues/15) |
+| 3 – Generative AI | Module 6: Model Context Protocol (MCP) — MCP server for 4 external APIs (weather, crypto, COVID-19, exchange rates) with metadata resources and a query endpoint, used by a LangChain agent on Gemini. 11 pytest tests. | ✅ | [module-6-mcp](phase-3/module-6-mcp/) | [#13](https://github.com/yousefshanti/Ai-training-plan/issues/13) |
+| 3 – Generative AI | Module 7: Multi-Agent Systems — CrewAI lead-qualification crew: Researcher, Scoring and Report Writer agents on Gemini, with rule-based scoring. 19 pytest tests, shared with Module 8. | ✅ | [module-7-multi-agent](phase-3/module-7-multi-agent/) | [#14](https://github.com/yousefshanti/Ai-training-plan/issues/14) |
+| 3 – Generative AI | Module 8: AI Evaluation & Benchmarking — Langfuse tracing plus rule checks and an LLM judge, in the Module 7 project. [Results](phase-3/module-7-multi-agent/eval_results.md) | 🚧 | [module-7-multi-agent](phase-3/module-7-multi-agent/) | [#15](https://github.com/yousefshanti/Ai-training-plan/issues/15) |
 | Final Project | End-to-End Data Science Pipeline (Streamlit) | ⬜ | — | [#16](https://github.com/yousefshanti/Ai-training-plan/issues/16) |
 
 ✅ done · 🚧 in progress · ⬜ to do
